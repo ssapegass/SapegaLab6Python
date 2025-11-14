@@ -1,0 +1,6 @@
+sapega/
+__pycache__/
+*.pyc
+employees.csv
+employees_report.xlsx
+.vscode/
